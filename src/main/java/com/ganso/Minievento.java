@@ -309,7 +309,7 @@ public class Minievento {
 
     private static boolean tem(ItemStack s, String marca) {
         CustomData dados = s.get(DataComponents.CUSTOM_DATA);
-        return dados != null && dados.contains(marca);
+        return dados != null && dados.copyTag().contains(marca);
     }
 
     static boolean ehOvo(ItemStack s) {
